@@ -1,0 +1,30 @@
+# Build & toolchain artifacts
+build/
+dist/
+.venv/
+.toolchain/
+*.so
+*.ptx
+*.o
+*.a
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Unreal Engine intermediate/binary outputs
+ue_plugin/*/Binaries/
+ue_plugin/*/Intermediate/
+ue_plugin/*/Saved/
+integrations/oceangym/overlay/engine/Binaries/
+integrations/oceangym/overlay/engine/Intermediate/
+integrations/oceangym/overlay/engine/Saved/
+
+# Runtime test outputs & downloaded large calibration datasets
+outputs/
+calibration/real_m1200d_samples/
+
+# Logs & OS files
+*.log
+.DS_Store

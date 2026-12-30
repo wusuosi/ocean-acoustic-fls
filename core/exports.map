@@ -1,0 +1,20 @@
+{
+    global:
+        acoustic_create_scene_v2;
+        acoustic_create_sensor;
+        acoustic_destroy_scene;
+        acoustic_destroy_sensor;
+        acoustic_get_last_error;
+        acoustic_register_materials;
+        acoustic_render_ping;
+        acoustic_set_advanced_physics;
+        acoustic_set_environment;
+        acoustic_update_deformable_vertices;
+        acoustic_update_instance_transforms;
+        acoustic_update_sensor_config;
+        acoustic_update_volume_clouds;
+        acoustic_upsert_instance;
+        acoustic_upsert_mesh;
+        acoustic_upsert_texture;
+    local: *;
+};
